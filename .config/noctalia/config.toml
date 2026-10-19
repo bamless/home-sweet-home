@@ -168,6 +168,9 @@ polkit_agent = true
     open_near_click_control_center = true
     transparency_mode = "soft"
 
+    [shell.launcher]
+    search_position = "top"
+
 [theme]
 builtin = "Tokyo-Night"
 community_palette = "Tokyo Night Storm"
