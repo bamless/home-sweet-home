@@ -27,6 +27,10 @@ hyprshot "$@" -o "$dir" -f "$file" --silent
 [ -f "$shot" ] || inotifywait -qq -t 5 -e close_write --include "$file" "$dir"
 [ -f "$shot" ] || exit 0
 
+if command -v wl-copy >/dev/null 2>&1; then
+    wl-copy --type image/png < "$shot"
+fi
+
 action=$(notify-send --wait \
     --app-name=Hyprshot     \
     --icon="$shot"          \
