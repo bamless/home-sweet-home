@@ -1,0 +1,12 @@
+id = "fabrizio/gpu-power"
+name = "GPU Power State"
+version = "1.0.0"
+plugin_api = 43
+author = "fabrizio"
+license = "MIT"
+icon = "zzz"
+description = "Shows the dGPU's PCI runtime-PM status (active/suspending/suspended) as a bar glyph."
+
+[[widget]]
+id = "status"
+entry = "status.luau"
