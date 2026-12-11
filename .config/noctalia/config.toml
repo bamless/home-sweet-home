@@ -201,7 +201,7 @@ format = " {:%H:%M %d/%m}"
 scale = 0.85000000000000009
 
 [widget.cpu]
-label_min_width = 30
+label_min_width = 24
 
 [widget.media]
 hide_when_no_media = true
